@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA | Skincare Store</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#FAF8F5] text-[#49392F]">
+
+    <!-- Announcement Bar -->
+    <div class="bg-[#DCC5B4] py-3 text-center">
+        <p class="text-sm font-medium tracking-wide">
+            FREE SHIPPING ON ALL ORDERS OVER $50 ✦
+        </p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="bg-white">
+        <nav class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+
+            <a href="index.html" class="text-3xl font-bold tracking-widest">
+                LUNA
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="index.html" class="hover:text-[#B58D75]">Home</a>
+                <a href="shop.html" class="hover:text-[#B58D75]">Shop</a>
+                <a href="skincare.html" class="hover:text-[#B58D75]">Skincare</a>
+                <a href="about.html" class="hover:text-[#B58D75]">About</a>
+                <a href="journal.html" class="hover:text-[#B58D75]">Journal</a>
+                <a href="contact.html" class="hover:text-[#B58D75]">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-5 text-sm">
+                <a href="cart.html">Cart (0)</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-8 py-16 grid md:grid-cols-2 gap-12 items-center">
+
+        <div>
+            <p class="uppercase tracking-[4px] text-sm text-[#B58D75] mb-5">
+                Skincare made simple
+            </p>
+
+            <h1 class="text-5xl md:text-6xl font-semibold leading-tight mb-6">
+                Your Skin,
+                <span class="text-[#B58D75]">Your Glow.</span>
+            </h1>
+
+            <p class="text-[#8B7A6E] leading-7 mb-8 max-w-md">
+                Discover skincare essentials made to nourish your skin
+                and bring out your natural glow.
+            </p>
+
+            <a href="shop.html"
+                class="inline-block bg-[#49392F] text-white px-8 py-4 text-sm hover:bg-[#806454] transition">
+                SHOP NOW
+            </a>
+        </div>
+
+        <div>
+            <img src="./images/hero.jpg"
+                alt="Skincare products"
+                class="w-full h-[450px] object-cover rounded-sm">
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="max-w-7xl mx-auto px-8 py-16">
+
+        <div class="text-center mb-12">
+            <p class="text-sm tracking-[3px] text-[#B58D75] mb-3">
+                EXPLORE OUR COLLECTION
+            </p>
+
+            <h2 class="text-3xl font-semibold">
+                Shop By Category
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+            <a href="skincare.html" class="group">
+                <img src="./images/cleansers.jpg"
+                    alt="Cleansers"
+                    class="w-full h-72 object-cover group-hover:opacity-80 transition">
+                <h3 class="text-xl font-medium mt-4">Cleansers</h3>
+                <p class="text-sm text-[#8B7A6E] mt-1">Cleanse and refresh</p>
+            </a>
+
+            <a href="skincare.html" class="group">
+                <img src="./images/serums.jpg"
+                    alt="Serums"
+                    class="w-full h-72 object-cover group-hover:opacity-80 transition">
+                <h3 class="text-xl font-medium mt-4">Serums</h3>
+                <p class="text-sm text-[#8B7A6E] mt-1">Give your skin a boost</p>
+            </a>
+
+            <a href="skincare.html" class="group">
+                <img src="./images/moisturizers.jpg"alt="Moisturizers"
+                    class="w-full h-72 object-cover group-hover:opacity-80 transition">
+                <h3 class="text-xl font-medium mt-4">Moisturizers</h3>
+                <p class="text-sm text-[#8B7A6E] mt-1">Hydrate and nourish</p>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="bg-[#F0EAE4] py-16">
+
+        <div class="max-w-7xl mx-auto px-8">
+
+            <div class="text-center mb-12">
+                <p class="text-sm tracking-[3px] text-[#B58D75] mb-3">
+                    OUR FAVORITES
+                </p>
+
+                <h2 class="text-3xl font-semibold">
+                    Featured Products
+                </h2>
+
+                <p class="text-[#8B7A6E] mt-3">
+                    Carefully selected essentials for your daily routine.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+
+                <div class="bg-white p-4">
+                    <img src="./images/product.jpg"
+                        alt="Daily Cleanser"
+                        class="w-full h-64 object-cover">
+                    <h3 class="font-medium mt-4">Daily Face Cleanser</h3>
+                    <p class="text-sm text-[#8B7A6E] mt-2">$18.00</p>
+                    <a href="product-details.html"
+                        class="block text-center bg-[#49392F] text-white py-3 mt-4 text-sm hover:bg-[#806454]">
+                        VIEW PRODUCT
+                    </a>
+                </div>
+
+                <div class="bg-white p-4">
+                    <img src="./images/product-2.jpg"
+                        alt="Vitamin C Serum"
+                        class="w-full h-64 object-cover">
+                    <h3 class="font-medium mt-4">Vitamin C Serum</h3>
+                    <p class="text-sm text-[#8B7A6E] mt-2">$25.00</p>
+                    <a href="product-details.html"
+                        class="block text-center bg-[#49392F] text-white py-3 mt-4 text-sm hover:bg-[#806454]">
+                        VIEW PRODUCT
+                    </a>
+                </div>
+
+                <div class="bg-white p-4">
+                    <img src="./images/product-3.jpg"
+                        alt="Hydrating Cream"
+                        class="w-full h-64 object-cover">
+                    <h3 class="font-medium mt-4">Hydrating Face Cream</h3>
+                    <p class="text-sm text-[#8B7A6E] mt-2">$22.00</p>
+                    <a href="product-details.html"
+                        class="block text-center bg-[#49392F] text-white py-3 mt-4 text-sm hover:bg-[#806454]">
+                        VIEW PRODUCT
+                    </a>
+                </div>
+
+                <div class="bg-white p-4">
+                    <img src="./images/product-4.jpg"
+                        alt="Daily Sunscreen"
+                        class="w-full h-64 object-cover">
+                    <h3 class="font-medium mt-4">Daily Sunscreen SPF 50</h3>
+                    <p class="text-sm text-[#8B7A6E] mt-2">$20.00</p>
+                    <a href="product-details.html"
+                        class="block text-center bg-[#49392F] text-white py-3 mt-4 text-sm hover:bg-[#806454]">
+                        VIEW PRODUCT
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="shop.html"
+                    class="inline-block border border-[#49392F] px-8 py-3 text-sm hover:bg-[#49392F] hover:text-white transition">
+                    VIEW ALL PRODUCTS
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="max-w-7xl mx-auto px-8 py-20 grid md:grid-cols-2 gap-12 items-center">
+
+        <div>
+            <img src="./images/about.jpg"
+                alt="Skincare routine"
+                class="w-full h-[400px] object-cover">
+        </div>
+
+        <div>
+            <p class="text-sm tracking-[3px] text-[#B58D75] mb-4">
+                ABOUT LUNA
+            </p><h2 class="text-4xl font-semibold leading-tight mb-6">
+                A Little Care Goes A Long Way.
+            </h2>
+
+            <p class="text-[#8B7A6E] leading-7 mb-8">
+                At LUNA, we believe skincare should feel simple,
+                enjoyable and effective. Our collection brings together
+                everyday essentials to help you care for your skin.
+            </p>
+
+            <a href="about.html"
+                class="inline-block bg-[#49392F] text-white px-8 py-4 text-sm hover:bg-[#806454]">
+                DISCOVER OUR STORY
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-[#DCC5B4] py-16 px-8 text-center">
+
+        <h2 class="text-3xl font-semibold mb-4">
+            Stay In The Glow
+        </h2>
+
+        <p class="text-sm text-[#6B5548] mb-8">
+            Subscribe to receive updates, special offers and skincare tips.
+        </p>
+
+        <form class="max-w-lg mx-auto flex">
+            <input type="email"
+                placeholder="Enter your email address"
+                class="bg-white px-5 py-4 flex-1 min-w-0 outline-none text-sm">
+
+            <button type="button"
+                class="bg-[#49392F] text-white px-6 py-4 text-sm hover:bg-[#806454]">
+                SUBSCRIBE
+            </button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#49392F] text-white px-8 pt-14 pb-8">
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+            <div>
+                <h2 class="text-3xl font-bold tracking-widest mb-4">LUNA</h2>
+                <p class="text-sm text-[#DCC5B4] leading-6">
+                    Your daily destination for simple and thoughtful skincare.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Quick Links</h3>
+                <ul class="space-y-3 text-sm text-[#DCC5B4]">
+                    <li><a href="index.html" class="hover:text-white">Home</a></li>
+                    <li><a href="shop.html" class="hover:text-white">Shop</a></li>
+                    <li><a href="about.html" class="hover:text-white">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Customer Care</h3>
+                <ul class="space-y-3 text-sm text-[#DCC5B4]">
+                    <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+                    <li><a href="cart.html" class="hover:text-white">Shopping Cart</a></li>
+                    <li><a href="journal.html" class="hover:text-white">Our Journal</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Follow Us</h3>
+                <p class="text-sm text-[#DCC5B4] leading-6">
+                    Follow LUNA for skincare inspiration and updates.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-[#806454] mt-12 pt-6 text-center">
+            <p class="text-sm text-[#DCC5B4]">
+                © 2026 LUNA. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

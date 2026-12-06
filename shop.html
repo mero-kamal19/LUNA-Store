@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | LUNA</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#FAF8F5] text-[#49392F]">
+
+    <!-- Announcement Bar -->
+    <div class="bg-[#DCC5B4] py-3 text-center">
+        <p class="text-sm font-medium tracking-wide">
+            FREE SHIPPING ON ALL ORDERS OVER $50 ✦
+        </p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="bg-white">
+        <nav class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+
+            <a href="index.html" class="text-3xl font-bold tracking-widest">
+                LUNA
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="index.html" class="hover:text-[#B58D75]">Home</a>
+                <a href="shop.html" class="text-[#B58D75]">Shop</a>
+                <a href="skincare.html" class="hover:text-[#B58D75]">Skincare</a>
+                <a href="about.html" class="hover:text-[#B58D75]">About</a>
+                <a href="journal.html" class="hover:text-[#B58D75]">Journal</a>
+                <a href="contact.html" class="hover:text-[#B58D75]">Contact</a>
+            </div>
+
+            <a href="cart.html" class="text-sm">Cart (0)</a>
+
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="bg-[#F0EAE4] py-16 text-center">
+
+        <p class="text-sm tracking-[4px] text-[#B58D75] mb-4">
+            DISCOVER YOUR FAVORITES
+        </p>
+
+        <h1 class="text-5xl font-semibold mb-5">
+            Shop All Products
+        </h1>
+
+        <p class="text-[#8B7A6E]">
+            Everything your skin needs, all in one place.
+        </p>
+
+        <p class="text-sm mt-5">
+            <a href="index.html" class="hover:text-[#B58D75]">Home</a>
+            <span class="mx-2">/</span>
+            <span class="text-[#B58D75]">Shop</span>
+        </p>
+
+    </section>
+
+    <!-- Shop Content -->
+    <main class="max-w-7xl mx-auto px-6 py-16">
+
+        <!-- Categories -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+
+            <a href="shop.html"
+                class="bg-[#49392F] text-white px-6 py-3 text-sm">
+                All Products
+            </a>
+
+            <a href="skincare.html"
+                class="border border-[#DCC5B4] px-6 py-3 text-sm hover:bg-[#DCC5B4]">
+                Cleansers
+            </a>
+
+            <a href="skincare.html"
+                class="border border-[#DCC5B4] px-6 py-3 text-sm hover:bg-[#DCC5B4]">
+                Serums
+            </a>
+
+            <a href="skincare.html"
+                class="border border-[#DCC5B4] px-6 py-3 text-sm hover:bg-[#DCC5B4]">
+                Moisturizers
+            </a>
+
+            <a href="skincare.html"
+                class="border border-[#DCC5B4] px-6 py-3 text-sm hover:bg-[#DCC5B4]">
+                Sunscreen
+            </a>
+
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-10">
+
+            <!-- Sidebar -->
+            <aside class="lg:col-span-1">
+
+                <h2 class="text-xl font-semibold mb-7">
+                    Filter Products
+                </h2>
+
+                <!-- Category Filter -->
+                <div class="border-b border-[#E5DCD3] pb-7 mb-7">
+
+                    <h3 class="font-semibold mb-5">Categories</h3>
+
+                    <div class="space-y-4 text-sm text-[#8B7A6E]">
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Cleansers
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Serums
+                        </label><label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Moisturizers
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Sunscreen
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Price Filter -->
+                <div class="border-b border-[#E5DCD3] pb-7 mb-7">
+
+                    <h3 class="font-semibold mb-5">Price Range</h3>
+
+                    <div class="space-y-4 text-sm text-[#8B7A6E]">
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Under $20
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            $20 - $40
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            $40 - $60
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Above $60
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Skin Type -->
+                <div class="border-b border-[#E5DCD3] pb-7">
+
+                    <h3 class="font-semibold mb-5">Skin Type</h3>
+
+                    <div class="space-y-4 text-sm text-[#8B7A6E]">
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Dry Skin
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Oily Skin
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Combination Skin
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="checkbox" class="accent-[#49392F]">
+                            Sensitive Skin
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <!-- Products Area -->
+            <section class="lg:col-span-3">
+
+                <!-- Products Header -->
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+
+                    <p class="text-sm text-[#8B7A6E]">
+                        Showing 12 Products
+                    </p>
+
+                    <select class="border border-[#DCC5B4] bg-white px-4 py-3 text-sm outline-none">
+                        <option>Default Sorting</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest Products</option>
+                    </select>
+
+                </div>
+
+                <!-- Products Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+                    <!-- Product 1 -->
+                    <div class="bg-white p-3 group">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#B87567] text-white text-xs px-3 py-2">-20%
+                            </span>
+                            <img src="./images/product.jpg" alt="Daily Cleanser"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">CLEANSERS</p>
+                        <h3 class="font-medium mt-2">Daily Face Cleanser</h3>
+                        <div class="flex gap-3 mt-3 text-sm">
+                            <span class="font-semibold">$18.00</span>
+                            <span class="text-gray-400 line-through">$22.00</span>
+                        </div>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#71866A] text-white text-xs px-3 py-2">
+                                NEW
+                            </span>
+                            <img src="./images/product-2.jpg" alt="Vitamin C Serum"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SERUMS</p>
+                        <h3 class="font-medium mt-2">Vitamin C Serum</h3>
+                        <p class="font-semibold text-sm mt-3">$25.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-3.jpg" alt="Hydrating Cream"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">MOISTURIZERS</p>
+                        <h3 class="font-medium mt-2">Hydrating Face Cream</h3>
+                        <p class="font-semibold text-sm mt-3">$22.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#B87567] text-white text-xs px-3 py-2">
+                                -15%
+                            </span>
+                            <img src="./images/product-4.jpg" alt="Daily Sunscreen"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SUNSCREEN</p>
+                        <h3 class="font-medium mt-2">Daily Sunscreen SPF 50</h3>
+                        <div class="flex gap-3 mt-3 text-sm">
+                            <span class="font-semibold">$20.00</span>
+                            <span class="text-gray-400 line-through">$24.00</span>
+                        </div>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div><!-- Product 5 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#71866A] text-white text-xs px-3 py-2">
+                                NEW
+                            </span>
+                            <img src="./images/product-5.jpg" alt="Gentle Facial Wash"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">CLEANSERS</p>
+                        <h3 class="font-medium mt-2">Gentle Facial Wash</h3>
+                        <p class="font-semibold text-sm mt-3">$16.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-6.jpg" alt="Glow Booster Serum"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SERUMS</p>
+                        <h3 class="font-medium mt-2">Glow Booster Serum</h3>
+                        <p class="font-semibold text-sm mt-3">$30.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-7.jpg" alt="Daily Moisturizer"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">MOISTURIZERS</p>
+                        <h3 class="font-medium mt-2">Daily Moisturizer</h3>
+                        <p class="font-semibold text-sm mt-3">$28.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#B87567] text-white text-xs px-3 py-2">
+                                -10%
+                            </span>
+                            <img src="./images/product-8.jpg" alt="Sun Protection Cream"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SUNSCREEN</p>
+                        <h3 class="font-medium mt-2">Sun Protection Cream</h3>
+                        <div class="flex gap-3 mt-3 text-sm">
+                            <span class="font-semibold">$27.00</span>
+                            <span class="text-gray-400 line-through">$30.00</span>
+                        </div>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 9 --><div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-9.jpg" alt="Refreshing Cleanser"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">CLEANSERS</p>
+                        <h3 class="font-medium mt-2">Refreshing Cleanser</h3>
+                        <p class="font-semibold text-sm mt-3">$19.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-10.jpg" alt="Hydration Serum"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SERUMS</p>
+                        <h3 class="font-medium mt-2">Hydration Serum</h3>
+                        <p class="font-semibold text-sm mt-3">$32.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <span class="absolute top-3 left-3 bg-[#71866A] text-white text-xs px-3 py-2">
+                                NEW
+                            </span>
+                            <img src="./images/product-11.jpg" alt="Nourishing Night Cream"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">MOISTURIZERS</p>
+                        <h3 class="font-medium mt-2">Nourishing Night Cream</h3>
+                        <p class="font-semibold text-sm mt-3">$35.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="bg-white p-3">
+                        <div class="relative">
+                            <img src="./images/product-12.jpg" alt="Daily Sun Shield"
+                                class="w-full h-64 object-cover">
+                        </div>
+                        <p class="text-xs text-[#B58D75] mt-4">SUNSCREEN</p>
+                        <h3 class="font-medium mt-2">Daily Sun Shield</h3>
+                        <p class="font-semibold text-sm mt-3">$24.00</p>
+                        <a href="product-details.html"
+                            class="block text-center bg-[#49392F] text-white py-3 mt-4 text-xs hover:bg-[#806454]">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+                <div class="flex justify-center items-center gap-3 mt-14">
+
+                    <button class="bg-[#49392F] text-white w-10 h-10">1</button>
+
+                    <button class="border border-[#DCC5B4] w-10 h-10 hover:bg-[#DCC5B4]">2</button>
+
+                    <button class="border border-[#DCC5B4] w-10 h-10 hover:bg-[#DCC5B4]">3</button>
+
+                    <button class="border border-[#DCC5B4] px-4 h-10 hover:bg-[#DCC5B4]">
+                        Next →
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main><!-- Newsletter -->
+    <section class="bg-[#DCC5B4] py-16 px-8 text-center">
+
+        <h2 class="text-3xl font-semibold mb-4">
+            Stay In The Glow
+        </h2>
+
+        <p class="text-sm text-[#6B5548] mb-8">
+            Subscribe to receive updates, special offers and skincare tips.
+        </p>
+
+        <form class="max-w-lg mx-auto flex">
+            <input type="email"
+                placeholder="Enter your email address"class="bg-white px-5 py-4 flex-1 min-w-0 outline-none text-sm">
+
+            <button type="button"
+                class="bg-[#49392F] text-white px-6 py-4 text-sm hover:bg-[#806454]">
+                SUBSCRIBE
+            </button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#49392F] text-white px-8 pt-14 pb-8">
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+            <div>
+                <h2 class="text-3xl font-bold tracking-widest mb-4">LUNA</h2>
+                <p class="text-sm text-[#DCC5B4] leading-6">
+                    Your daily destination for simple and thoughtful skincare.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Quick Links</h3>
+                <ul class="space-y-3 text-sm text-[#DCC5B4]">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Customer Care</h3>
+                <ul class="space-y-3 text-sm text-[#DCC5B4]">
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="journal.html">Our Journal</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold mb-5">Follow Us</h3>
+                <p class="text-sm text-[#DCC5B4] leading-6">
+                    Follow LUNA for skincare inspiration and updates.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-[#806454] mt-12 pt-6 text-center">
+            <p class="text-sm text-[#DCC5B4]">
+                © 2026 LUNA. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

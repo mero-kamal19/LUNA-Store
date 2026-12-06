@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA | Shopping Cart</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#FAF8F5] text-[#49392F]">
+
+    <!-- Announcement Bar -->
+    <div class="bg-[#49392F] text-white text-center py-2 text-sm">
+        FREE SHIPPING ON ALL ORDERS OVER $50 ✦
+    </div>
+
+    <!-- Navbar -->
+    <header class="bg-white">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif tracking-widest">LUNA</a>
+
+            <div class="hidden md:flex gap-7 text-sm">
+                <a href="index.html" class="hover:text-[#B58D75]">Home</a>
+                <a href="shop.html" class="hover:text-[#B58D75]">Shop</a>
+                <a href="skincare.html" class="hover:text-[#B58D75]">Skincare</a>
+                <a href="about.html" class="hover:text-[#B58D75]">About</a>
+                <a href="journal.html" class="hover:text-[#B58D75]">Journal</a>
+                <a href="contact.html" class="hover:text-[#B58D75]">Contact</a>
+                <a href="cart.html" class="text-[#B58D75]">Cart (2)</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="bg-[#F0EAE4] py-16 px-6 text-center">
+        <p class="text-sm tracking-[4px] text-[#B58D75] mb-4">
+            YOUR SHOPPING BAG
+        </p>
+
+        <h1 class="text-4xl md:text-5xl font-serif">
+            Shopping Cart
+        </h1>
+
+        <p class="text-[#8B7A6E] mt-4">
+            Review your items before checking out.
+        </p>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="max-w-7xl mx-auto px-6 py-6 text-sm text-[#8B7A6E]">
+        <a href="index.html" class="hover:text-[#B58D75]">Home</a>
+        <span class="mx-2">/</span>
+        <span class="text-[#49392F]">Shopping Cart</span>
+    </div>
+
+    <!-- Cart Content -->
+    <section class="max-w-7xl mx-auto px-6 py-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+            <!-- Cart Items -->
+            <div class="lg:col-span-2">
+
+                <div class="flex justify-between items-center border-b border-[#DCC5B4] pb-5 mb-6">
+                    <h2 class="text-2xl font-serif">Your Items</h2>
+                    <span class="text-sm text-[#8B7A6E]">2 Products</span>
+                </div>
+
+                <!-- Product 1 -->
+                <div class="bg-white p-5 mb-5 flex flex-col sm:flex-row gap-6">
+
+                    <img src="./images/product.jpg"
+                         alt="Hydrating Face Serum"
+                         class="w-full sm:w-36 h-40 object-cover">
+
+                    <div class="flex-1 flex flex-col justify-between">
+
+                        <div>
+                            <p class="text-xs tracking-widest text-[#B58D75]">
+                                LUNA SKINCARE
+                            </p>
+
+                            <h3 class="text-xl font-serif mt-2">
+                                Hydrating Face Serum
+                            </h3>
+
+                            <p class="text-sm text-[#8B7A6E] mt-2">
+                                30ml
+                            </p>
+                        </div>
+
+                        <div class="flex justify-between items-center mt-5">
+                            <div class="flex items-center border border-[#DCC5B4]">
+                                <button type="button" class="px-3 py-2">−</button>
+                                <span class="px-4 py-2 border-x border-[#DCC5B4]">1</span>
+                                <button type="button" class="px-3 py-2">+</button>
+                            </div>
+
+                            <div class="text-right">
+                                <p class="font-medium">$29.00</p>
+                                <button type="button"
+                                        class="text-xs text-[#A58D7D] underline mt-2">
+                                    Remove
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white p-5 mb-5 flex flex-col sm:flex-row gap-6">
+
+                    <img src="./images/product-2.jpg"
+                         alt="Daily Cleanser"
+                         class="w-full sm:w-36 h-40 object-cover">
+
+                    <div class="flex-1 flex flex-col justify-between">
+
+                        <div>
+                            <p class="text-xs tracking-widest text-[#B58D75]">
+                                LUNA SKINCARE
+                            </p>
+
+                            <h3 class="text-xl font-serif mt-2">
+                                Daily Cleanser
+                            </h3>
+
+                            <p class="text-sm text-[#8B7A6E] mt-2">
+                                150ml
+                            </p>
+                        </div>
+
+                        <div class="flex justify-between items-center mt-5">
+                            <div class="flex items-center border border-[#DCC5B4]">
+                                <button type="button" class="px-3 py-2">−</button>
+                                <span class="px-4 py-2 border-x border-[#DCC5B4]">1</span>
+                                <button type="button" class="px-3 py-2">+</button>
+                            </div>
+
+                            <div class="text-right">
+                                <p class="font-medium">$18.00</p>
+                                <button type="button"
+                                        class="text-xs text-[#A58D7D] underline mt-2">
+                                    Remove
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a href="shop.html"
+                   class="inline-block text-sm border-b border-[#B58D75] pb-1 mt-3 hover:text-[#B58D75]">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+            <!-- Order Summary -->
+            <div>
+                <div class="bg-white p-7 shadow-sm">
+
+                    <h2 class="text-2xl font-serif border-b border-[#E5DCD4] pb-5">
+                        Order Summary
+                    </h2>
+
+                    <div class="space-y-5 py-6 text-sm">
+
+                        <div class="flex justify-between">
+                            <span class="text-[#8B7A6E]">Subtotal</span>
+                            <span>$47.00</span>
+                        </div>
+
+                        <div class="flex justify-between">
+                            <span class="text-[#8B7A6E]">Shipping</span>
+                            <span>$5.00</span>
+                        </div>
+
+                        <div class="flex justify-between">
+                            <span class="text-[#8B7A6E]">Discount</span>
+                            <span class="text-[#B58D75]">-$0.00</span>
+                        </div>
+
+                    </div>
+
+                    <div class="border-t border-[#E5DCD4] pt-5 flex justify-between font-medium text-lg">
+                        <span>Total</span>
+                        <span>$52.00</span>
+                    </div>
+
+                    <button type="button"
+                            class="w-full bg-[#49392F] text-white py-4 mt-7 hover:bg-[#B58D75] transition">
+                        PROCEED TO CHECKOUT
+                    </button>
+
+                    <p class="text-xs text-center text-[#8B7A6E] mt-5 leading-6">
+                        Shipping and taxes are calculated at checkout.
+                    </p>
+
+                </div>
+
+                <!-- Payment Info -->
+                <div class="bg-[#F0EAE4] p-6 mt-5 text-center">
+                    <h3 class="font-serif text-lg">
+                        Secure Shopping
+                    </h3>
+
+                    <p class="text-sm text-[#8B7A6E] mt-3 leading-6">
+                        Your shopping experience matters to us.
+                        Shop your favorite skincare essentials with confidence.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-[#F0EAE4] py-14 px-6 text-center mt-10">
+        <h2 class="text-3xl font-serif">
+            Join the LUNA Community
+        </h2>
+
+        <p class="text-[#8B7A6E] mt-3">
+            Get skincare tips and updates straight to your inbox.
+        </p>
+
+        <div class="max-w-lg mx-auto flex mt-7">
+            <input type="email"
+                   placeholder="Your email address"
+                   class="bg-white px-4 py-3 flex-1 min-w-0 outline-none">
+
+            <button type="button"
+                    class="bg-[#49392F] text-white px-6 hover:bg-[#B58D75]">
+                Subscribe
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#49392F] text-white px-6 py-12">
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div>
+                <h2 class="text-3xl font-serif tracking-widest">LUNA</h2>
+                <p class="text-[#DCC5B4] text-sm mt-4 leading-6">
+                    Thoughtful skincare for your everyday glow.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-serif text-lg mb-4">Quick Links</h3>
+
+                <div class="flex flex-col gap-3 text-sm text-[#DCC5B4]">
+                    <a href="index.html" class="hover:text-white">Home</a>
+                    <a href="shop.html" class="hover:text-white">Shop</a>
+                    <a href="about.html" class="hover:text-white">About</a>
+                    <a href="contact.html" class="hover:text-white">Contact</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-serif text-lg mb-4">Follow Us</h3>
+                <p class="text-sm text-[#DCC5B4]">
+                    Instagram · Facebook · Pinterest
+                </p>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-[#806B5E] mt-10 pt-6 text-center text-sm text-[#DCC5B4]">
+            © 2026 LUNA. All rights reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
